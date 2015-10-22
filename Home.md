@@ -1,10 +1,8 @@
-# Framework Web
-Esta Wiki contiene información sobre el proyecto Framework web y sobre algunos subproyectos relacionados:
+# Introduccion
+Esta wiki contiene informacion sobre el desarrollo de tres proyectos que se llevan en conjunto:
 
-* ExtJS
-* PHP
-* Framework
-* Sistema Base
-
-
+* [Extjs](Extjs/Home)
+* [PHP](PHP/Home)
+* [Framework](Framework/Home)
+* [Sistema Base](Sistema Base/Home)
 

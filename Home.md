@@ -1,5 +1,12 @@
 # Framework Web
-Framework web basado en Extjs, PHP y PostgreSQL que puede ser utilizado como base para desarrollar otros módulos.
+Framework web basado en Extjs, PHP y PostgreSQL que puede ser utilizado como base para desarrollar cualquier módulo de un sistema de gestión del tipo ERP.
+
+Ventajas del Framework:
+
+* Diseño de arquitectura modular y escalable.
+* Excelente nivel de performance
+* Basado en componentes de código fuente abierto
+* Alto nivel de reutilización de componentes
 
 El framework cuenta con un generador de código fuente que permite automatizar la creación de ABMs del tipo Tabla y Maestro-Detalle
 

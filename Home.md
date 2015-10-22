@@ -11,7 +11,7 @@ Ventajas del Framework:
 El framework cuenta con un generador de código fuente que permite automatizar la creación de ABMs del tipo Tabla y Maestro-Detalle
 
 ## Arquitectura
-Arquitectura web distribuida en 2 capas principales:
+Arquitectura web distribuida en 3 capas principales:
 
 * Capa de presentación: ExtJS sobre Javascript 
 * Capa de servicios: Implementada sobre PHP, expone Webservices JSON
